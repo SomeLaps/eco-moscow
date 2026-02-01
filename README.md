@@ -2,7 +2,7 @@
 
 Демонстрационный проект анализа качества воздуха и метеоданных Москвы на основе открытых данных.
 
-![Dashboard Preview](screenshots/dashboard.png)
+![Dashboard Preview](pictures/dashboard.jpg)
 
 ## 🔍 Возможности
 
