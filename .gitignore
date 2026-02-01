@@ -1,0 +1,30 @@
+# Секреты
+.env
+*.env
+secrets/
+credentials.json
+
+# Кэш и временные файлы
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# Базы данных (локальные)
+*.sqlite
+*.sqlite3
+*.db
+
+# Визуализации (можно коммитить изображения, но не кэш)
+output/*.html
+!output/*.png
+!output/*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
